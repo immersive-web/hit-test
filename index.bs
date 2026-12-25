@@ -622,7 +622,7 @@ Note: The {{XRRay}}'s {{XRRay/matrix}} can be used to easily position graphical 
 To <dfn for="XRRay">obtain the matrix</dfn> for a given {{XRRay}} |ray|
 
   1. If |ray|'s [=XRRay/matrix=] is not <code>null</code>, perform the following steps:
-    1. If the operation {{IsDetachedBuffer}} on |ray|'s [=XRRay/matrix=]'s `[[ViewedArrayBuffer]]` internal slot is <code>false</code>, return |ray|'s [=XRRay/matrix=].
+    1. If the operation {{IsDetachedBuffer}} on |ray|'s [=XRRay/matrix=]'s <code>\[[ViewedArrayBuffer]]</code> internal slot is <code>false</code>, return |ray|'s [=XRRay/matrix=].
   1. Let |z| be the vector <code>[0, 0, -1]</code>.
   1. Let |axis| be the vector cross product of |z| and |ray|'s {{XRRay/direction}}, <code>z × direction</code>.
   1. Let |cos_angle| be the scalar dot product of |z| and |ray|'s {{XRRay/direction}}, <code>z · direction</code>.
