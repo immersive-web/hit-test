@@ -279,6 +279,6 @@ interface XRTransientInputHitTestResult {
 interface XRRay {
   [SameObject] readonly attribute DOMPointReadOnly origin;
   [SameObject] readonly attribute DOMPointReadOnly direction;
-  [SameObject] readonly attribute Float32Array matrix;
+  readonly attribute Float32Array matrix;
 };
 ```
