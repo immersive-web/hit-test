@@ -636,7 +636,7 @@ To <dfn for="XRRay">obtain the matrix</dfn> for a given {{XRRay}} |ray|
       <dd> Set |rotation| to an identity matrix.
     </dl>
   1. Let |translation| be the translation matrix with components corresponding to |ray|'s {{XRRay/origin}}.
-  1. Let |matrix| be the result of premultiplying |rotation| from the left onto |translation| (i.e. <code>translation * rotation</code>) in column-vector notation.
+  1. Let |matrix| be the result of multiplying |translation| by |rotation| (i.e. <code>translation * rotation</code>) in column-vector notation.
   1. Set |ray|'s [=XRRay/matrix=] to |matrix|.
   1. Return |matrix|.
 
